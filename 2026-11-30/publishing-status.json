@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "timezone": "Asia/Kolkata",
+  "run_id": "2026-11-30-CENTRAL-BRAND-SUPERVISOR",
+  "overall_status": "blocked_preflight",
+  "preflight": {
+    "docs_read": [
+      "README.md",
+      "production/README.md",
+      "docs/SOCIAL_PUBLISHING_AUTOMATION.md",
+      "docs/SHORT_FORM_PRODUCTION_ENGINE.md",
+      ".github/workflows/production-factory.yml",
+      ".github/workflows/production-factory-ci.yml",
+      "jobs/aset-youtube-notification-ledger.json"
+    ],
+    "yt_read": [
+      "README.md",
+      "AUTOMATION_PIPELINE.md",
+      "content-index.json",
+      "2026-11-28/publishing-status.json",
+      "2026-11-29/publishing-status.json"
+    ],
+    "today_ledger_before_run": "not_found",
+    "recent_history": "content-index contains entries through 2026-11-29; daily reports exist for 2026-11-28 and 2026-11-29; 2026-11-25 through 2026-11-27 dated reports are absent from repository tree; no recent release-ready package directories or SHA-256 fingerprints found in indexed entries",
+    "supervisor_script": "production/production_supervisor.py not present in DOCS main tree; no allowlisted health or repair command executed",
+    "runner": "not_verified_online; GitHub Actions runner inventory endpoint unavailable to this connection; no successful docs-production job evidence observed",
+    "local_resources": "not tested: owner-host storage, FFmpeg, ffprobe, full decode, GPU/VRAM, local TTS endpoint, cached models, model weights and commercial licenses",
+    "docs_factory_scope": "production/README.md explicitly documents an English-narrated YouTube plus Instagram/Postiz queue; it is not the requested Marathi-first three-brand Buffer pipeline",
+    "failure_class": "INFRA",
+    "evidence": "DOCS production factory requires a self-hosted Linux runner labelled docs-production and local SearXNG/Ollama/Kokoro services; runner online status and local dependencies were not verifiable."
+  },
+  "buffer": {
+    "organization": "My organization",
+    "organization_id": "6aea10af273e0b47e1d3aaf1",
+    "checked_at": "2026-11-30T08:40:20+05:30",
+    "channels": [
+      {
+        "name": "Aset",
+        "id": "6af01ffc62b70b94b0baef5e",
+        "service": "youtube",
+        "connected": true,
+        "locked": false
+      },
+      {
+        "name": "arcstudio91",
+        "id": "6aea9a9ce29c69a17155bafe",
+        "service": "instagram",
+        "connected": true,
+        "locked": false
+      },
+      {
+        "name": "brandsstudio11",
+        "id": "6aea92efe29c69a17155710a",
+        "service": "instagram",
+        "connected": false,
+        "locked": false,
+        "observation": "Exact channel ID was absent from live list_channels response; prior owner-supplied channel identity is retained only as expected destination, not treated as connected."
+      }
+    ],
+    "aset_posts": {
+      "sent_count": 16,
+      "sent_after_notification_baseline": 6,
+      "scheduled_sending_error_count": 0,
+      "pagination_complete": true,
+      "newly_confirmed_after_baseline": 0,
+      "notification_ledger": "DOCS jobs/aset-youtube-notification-ledger.json",
+      "new_post_ids": []
+    },
+    "arcstudio91_instagram_posts": {
+      "sent_count": 59,
+      "scheduled_sending_error_count": 0,
+      "pagination_complete": true,
+      "latest_sent_at": "2026-11-08T17:45:05.642Z",
+      "post_baseline_for_reels_only": "2026-11-21",
+      "sent_since_reels_only_effective_date": 0
+    },
+    "brandstudio_instagram": "not queried because exact channel was absent from live channel list and disconnected; no create attempted"
+  },
+  "totals": {
+    "requested_candidates": 10,
+    "rendered_candidates": 0,
+    "final_videos_created": 0,
+    "public_media_packages_archived": 0,
+    "buffer_posts_created": 0,
+    "scheduled": 0,
+    "sent": 0,
+    "blocked": 10
+  },
+  "entries": [
+    {
+      "stream": "brandstudio",
+      "platform": "youtube",
+      "format": "short-01",
+      "run_id": "2026-11-30-BRANDSTUDIO-YT-SHORT-01",
+      "status": "blocked",
+      "research": "not_run",
+      "script": "not_run",
+      "assets": "blocked",
+      "render": "blocked",
+      "technical_qa": "not_run",
+      "fact_rights_qa": "not_run",
+      "approval_state": "human_review_waived_for_youtube_only",
+      "release_state": "blocked_infra_preflight",
+      "provider_status": "not_submitted"
+    },
+    {
+      "stream": "brandstudio",
+      "platform": "youtube",
+      "format": "short-02",
+      "run_id": "2026-11-30-BRANDSTUDIO-YT-SHORT-02",
+      "status": "blocked",
+      "research": "not_run",
+      "script": "not_run",
+      "assets": "blocked",
+      "render": "blocked",
+      "technical_qa": "not_run",
+      "fact_rights_qa": "not_run",
+      "approval_state": "human_review_waived_for_youtube_only",
+      "release_state": "blocked_infra_preflight",
+      "provider_status": "not_submitted"
+    },
+    {
+      "stream": "brandstudio",
+      "platform": "youtube",
+      "format": "long-01",
+      "run_id": "2026-11-30-BRANDSTUDIO-YT-LONG-01",
+      "status": "blocked",
+      "research": "not_run",
+      "script": "not_run",
+      "assets": "blocked",
+      "render": "blocked",
+      "technical_qa": "not_run",
+      "fact_rights_qa": "not_run",
+      "approval_state": "human_review_waived_for_youtube_only",
+      "release_state": "blocked_infra_preflight",
+      "provider_status": "not_submitted"
+    },
+    {
+      "stream": "brandstudio",
+      "platform": "youtube",
+      "format": "long-02",
+      "run_id": "2026-11-30-BRANDSTUDIO-YT-LONG-02",
+      "status": "blocked",
+      "research": "not_run",
+      "script": "not_run",
+      "assets": "blocked",
+      "render": "blocked",
+      "technical_qa": "not_run",
+      "fact_rights_qa": "not_run",
+      "approval_state": "human_review_waived_for_youtube_only",
+      "release_state": "blocked_infra_preflight",
+      "provider_status": "not_submitted"
+    },
+    {
+      "stream": "brandstudio",
+      "platform": "instagram",
+      "format": "feed_image",
+      "run_id": "2026-11-30-BRANDSTUDIO-IG-FEED",
+      "status": "blocked",
+      "failure_class": "ACCOUNT+INFRA",
+      "reason": "expected exact channel absent from live channel list/disconnected; render resources unverified",
+      "provider_status": "not_submitted"
+    },
+    {
+      "stream": "brandstudio",
+      "platform": "instagram",
+      "format": "five_slide_carousel",
+      "run_id": "2026-11-30-BRANDSTUDIO-IG-CAROUSEL",
+      "status": "blocked",
+      "failure_class": "ACCOUNT+INFRA",
+      "reason": "expected exact channel absent from live channel list/disconnected; render resources unverified",
+      "provider_status": "not_submitted"
+    },
+    {
+      "stream": "brandstudio",
+      "platform": "instagram",
+      "format": "reel",
+      "run_id": "2026-11-30-BRANDSTUDIO-IG-REEL",
+      "status": "blocked",
+      "failure_class": "ACCOUNT+INFRA",
+      "reason": "expected exact channel absent from live channel list/disconnected; render resources unverified",
+      "provider_status": "not_submitted"
+    },
+    {
+      "stream": "au-invest",
+      "platform": "youtube",
+      "format": "docs_approved_daily_video_or_short",
+      "run_id": "2026-11-30-AU-INVEST-YT-DAILY",
+      "status": "blocked",
+      "failure_class": "INFRA+APPROVAL",
+      "reason": "runner/render path unverified; full-watch/full-listen approval absent",
+      "provider_status": "not_submitted"
+    },
+    {
+      "stream": "arcstudio91",
+      "platform": "youtube",
+      "format": "docs_approved_video_or_short",
+      "run_id": "2026-11-30-ARCSTUDIO91-YT-DAILY",
+      "status": "blocked",
+      "failure_class": "INFRA+APPROVAL",
+      "reason": "runner/render path unverified; independent YouTube full-watch/full-listen approval absent",
+      "provider_status": "not_submitted"
+    },
+    {
+      "stream": "arcstudio91",
+      "platform": "instagram",
+      "format": "native_reel_only",
+      "run_id": "2026-11-30-ARCSTUDIO91-IG-REEL",
+      "status": "blocked",
+      "failure_class": "INFRA+APPROVAL",
+      "reason": "runner/render path unverified; independent Instagram full-watch/full-listen approval absent",
+      "provider_status": "not_submitted",
+      "skipped_formats": [
+        "feed_image",
+        "carousel",
+        "stories"
+      ]
+    }
+  ],
+  "automation_estate": {
+    "inventory_total": 23,
+    "enabled": 3,
+    "paused": 15,
+    "completed_one_time": [
+      [
+        "6abd22a65e8c8191ae9db4eb2d924079",
+        "Finance Video Check Day 2"
+      ],
+      [
+        "6abd22a40e5c8191bffd8d321f7c0ac8",
+        "Finance Video Check Day 1"
+      ],
+      [
+        "6abd22a8bfbc8191baf6641d6297c9f1",
+        "Finance Video Check Day 3"
+      ],
+      [
+        "6ab51608c2088191a1a346e1400c2471",
+        "Jeweller Email 3"
+      ],
+      [
+        "6ab516069294819192f20262f951a120",
+        "Jeweller Email 2"
+      ],
+      [
+        "6ab516045f588191852377d7432f492d",
+        "Jeweller Email 1"
+      ]
+    ],
+    "pagination_complete": true,
+    "enabled_register": [
+      {
+        "id": "6b0c31afcb7881919a9b80c6999aece0",
+        "title": "NUMBERS Daily Audit",
+        "state": "ENABLED + NEEDS_CHECK",
+        "last_run": null,
+        "latest_result": "none"
+      },
+      {
+        "id": "6af5e8c4465c81919de4d2dac26e96bc",
+        "title": "DOCS Global Stock Markets Agent",
+        "state": "ENABLED + NEEDS_CHECK",
+        "last_run": "2026-11-29T12:37:28.063700Z",
+        "latest_run_id": "3851e97b-8558-8322-a070-e92aa70fe29a",
+        "latest_result": "completed monitoring; production blocked because current factory is not the required YouTube-only configuration"
+      },
+      {
+        "id": "6ae31d4d9e48819183df3fbf8097a017",
+        "title": "Self-healing brand publisher",
+        "state": "ENABLED + NEEDS_CHECK",
+        "last_run": "2026-11-29T02:43:49.998368Z",
+        "current_run_id": "05c60392-01e4-832a-944e-c52ed09f8e27",
+        "current_run_state": "in_progress",
+        "latest_result_run_id": "7df3b9b6-7204-8323-83ae-a32ee534ee51",
+        "latest_result": "2026-11-29 blocked preflight"
+      }
+    ],
+    "paused_intentional": [
+      [
+        "6b0323a90d588191837de5a82c1c215c",
+        "ASET Daily Auto Publisher"
+      ],
+      [
+        "6ad981fc130881919ed1c386806258ce",
+        "ARCSTUDIO91 Daily Carousel"
+      ],
+      [
+        "6af1d8d1a6f08191a142eaa736100aeb",
+        "Notify me when an Aset YouTube video is published"
+      ],
+      [
+        "6adfe133f2e08191bbe28deaa18e2b15",
+        "ARCSTUDIO91 Marathi Daily Content"
+      ],
+      [
+        "6ad31f1eb2908191bf5ec067ed031574",
+        "Aset YouTube daily publisher"
+      ],
+      [
+        "6ae2cb7f3b9c81919c7d043d493ca748",
+        "BRANDSTUDIO Phone SEO Auto-Post"
+      ],
+      [
+        "6abd22b7f04481919e8605502212a3b9",
+        "Finance Video Daily Supervisor"
+      ],
+      [
+        "6ac656287b10819191fbba56b6eb4d82",
+        "Daily Finance Videos"
+      ]
+    ],
+    "paused_possibly_unintentional": [
+      [
+        "Automation_1fbf2ba07cd08191affa2683bf3d3f39",
+        "BrandStudio Nashik Electronics Outreach",
+        "side-effecting email sender; leave paused and do not reactivate without explicit owner review"
+      ],
+      [
+        "6af8371eeafc8191a4edd05ee1feb8c8",
+        "Monitor Redington partner application replies"
+      ],
+      [
+        "6ad5b5b3b5248191a78080df8040d273",
+        "COUNTRY STOCK"
+      ],
+      [
+        "6ac26a37af5c819197ac532d15683436",
+        "Revenue Opportunity Radar"
+      ],
+      [
+        "6ac26abd86b481919c066cbcd34ca486",
+        "Revenue Autopilot",
+        "external commercial/account side effects possible"
+      ],
+      [
+        "6ac2698009ec81918d5a01a382c78378",
+        "Bug Bounty Radar"
+      ]
+    ],
+    "note": "Inventory summary lists 15 paused and 5 completed, but the visible named lists above contain 14 paused and 6 completed entries; one additional paused/completed task classification requires a fresh inventory reconciliation. The exact 23-task snapshot was retained; no task was modified."
+  },
+  "repairs": [],
+  "retries": [],
+  "owner_actions": [
+    "Verify/register the DOCS docs-production self-hosted Linux runner and confirm its local SearXNG/Ollama/Kokoro/FFmpeg/ffprobe environment; only then run the production health checks.",
+    "Reconnect @brandsstudio11 in Buffer; owner-only action.",
+    "Implement or explicitly authorize a Marathi-first, three-brand Buffer production adapter; current DOCS autonomous factory is English narration plus Postiz, not this target.",
+    "Record separate exact-file full-watch/full-listen approvals for AU INVEST YouTube, ARCSTUDIO91 YouTube and ARCSTUDIO91 Instagram after final files exist."
+  ],
+  "notification": {
+    "channel_id": "6af01ffc62b70b94b0baef5e",
+    "baseline": "2026-11-09T19:59:16+05:30",
+    "eligible_sent_posts": 6,
+    "already_recorded_in_private_ledger": 6,
+    "newly_confirmed": 0,
+    "new_post_ids": []
+  },
+  "publication": {
+    "created": 0,
+    "archived_media_packages": 0,
+    "scheduled": 0,
+    "sent": 0,
+    "buffer_post_ids": []
+  }
+}
