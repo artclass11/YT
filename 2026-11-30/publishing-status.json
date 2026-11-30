@@ -232,10 +232,6 @@
         "Finance Video Check Day 1"
       ],
       [
-        "6abd22a8bfbc8191baf6641d6297c9f1",
-        "Finance Video Check Day 3"
-      ],
-      [
         "6ab51608c2088191a1a346e1400c2471",
         "Jeweller Email 3"
       ],
@@ -308,6 +304,11 @@
       [
         "6ac656287b10819191fbba56b6eb4d82",
         "Daily Finance Videos"
+      ],
+      [
+        "6abd22a8bfbc8191baf6641d6297c9f1",
+        "Finance Video Check Day 3",
+        "one-time date passed; no recorded run; left disabled"
       ]
     ],
     "paused_possibly_unintentional": [
@@ -338,7 +339,7 @@
         "Bug Bounty Radar"
       ]
     ],
-    "note": "Inventory summary lists 15 paused and 5 completed, but the visible named lists above contain 14 paused and 6 completed entries; one additional paused/completed task classification requires a fresh inventory reconciliation. The exact 23-task snapshot was retained; no task was modified."
+    "note": "Inventory returned 23 tasks with 3 enabled, 15 paused and 5 completed/one-time. Finance Video Check Day 3 is grouped with paused one-time tasks because its exact one-time schedule is past and no run is recorded. No task was modified."
   },
   "repairs": [],
   "retries": [],
