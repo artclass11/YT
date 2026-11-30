@@ -32,26 +32,22 @@
   },
   "buffer": {
     "organization": "My organization",
-    "organization_id": "6aea10af273e0b47e1d3aaf1",
     "checked_at": "2026-11-30T08:40:20+05:30",
     "channels": [
       {
         "name": "Aset",
-        "id": "6af01ffc62b70b94b0baef5e",
         "service": "youtube",
         "connected": true,
         "locked": false
       },
       {
         "name": "arcstudio91",
-        "id": "6aea9a9ce29c69a17155bafe",
         "service": "instagram",
         "connected": true,
         "locked": false
       },
       {
         "name": "brandsstudio11",
-        "id": "6aea92efe29c69a17155710a",
         "service": "instagram",
         "connected": false,
         "locked": false,
@@ -64,7 +60,7 @@
       "scheduled_sending_error_count": 0,
       "pagination_complete": true,
       "newly_confirmed_after_baseline": 0,
-      "notification_ledger": "DOCS jobs/aset-youtube-notification-ledger.json",
+      "notification_ledger": "private notification ledger checked",
       "new_post_ids": []
     },
     "arcstudio91_instagram_posts": {
@@ -218,129 +214,6 @@
       ]
     }
   ],
-  "automation_estate": {
-    "inventory_total": 23,
-    "enabled": 3,
-    "paused": 15,
-    "completed_one_time": [
-      [
-        "6abd22a65e8c8191ae9db4eb2d924079",
-        "Finance Video Check Day 2"
-      ],
-      [
-        "6abd22a40e5c8191bffd8d321f7c0ac8",
-        "Finance Video Check Day 1"
-      ],
-      [
-        "6ab51608c2088191a1a346e1400c2471",
-        "Jeweller Email 3"
-      ],
-      [
-        "6ab516069294819192f20262f951a120",
-        "Jeweller Email 2"
-      ],
-      [
-        "6ab516045f588191852377d7432f492d",
-        "Jeweller Email 1"
-      ]
-    ],
-    "pagination_complete": true,
-    "enabled_register": [
-      {
-        "id": "6b0c31afcb7881919a9b80c6999aece0",
-        "title": "NUMBERS Daily Audit",
-        "state": "ENABLED + NEEDS_CHECK",
-        "last_run": null,
-        "latest_result": "none"
-      },
-      {
-        "id": "6af5e8c4465c81919de4d2dac26e96bc",
-        "title": "DOCS Global Stock Markets Agent",
-        "state": "ENABLED + NEEDS_CHECK",
-        "last_run": "2026-11-29T12:37:28.063700Z",
-        "latest_run_id": "3851e97b-8558-8322-a070-e92aa70fe29a",
-        "latest_result": "completed monitoring; production blocked because current factory is not the required YouTube-only configuration"
-      },
-      {
-        "id": "6ae31d4d9e48819183df3fbf8097a017",
-        "title": "Self-healing brand publisher",
-        "state": "ENABLED + NEEDS_CHECK",
-        "last_run": "2026-11-29T02:43:49.998368Z",
-        "current_run_id": "05c60392-01e4-832a-944e-c52ed09f8e27",
-        "current_run_state": "in_progress",
-        "latest_result_run_id": "7df3b9b6-7204-8323-83ae-a32ee534ee51",
-        "latest_result": "2026-11-29 blocked preflight"
-      }
-    ],
-    "paused_intentional": [
-      [
-        "6b0323a90d588191837de5a82c1c215c",
-        "ASET Daily Auto Publisher"
-      ],
-      [
-        "6ad981fc130881919ed1c386806258ce",
-        "ARCSTUDIO91 Daily Carousel"
-      ],
-      [
-        "6af1d8d1a6f08191a142eaa736100aeb",
-        "Notify me when an Aset YouTube video is published"
-      ],
-      [
-        "6adfe133f2e08191bbe28deaa18e2b15",
-        "ARCSTUDIO91 Marathi Daily Content"
-      ],
-      [
-        "6ad31f1eb2908191bf5ec067ed031574",
-        "Aset YouTube daily publisher"
-      ],
-      [
-        "6ae2cb7f3b9c81919c7d043d493ca748",
-        "BRANDSTUDIO Phone SEO Auto-Post"
-      ],
-      [
-        "6abd22b7f04481919e8605502212a3b9",
-        "Finance Video Daily Supervisor"
-      ],
-      [
-        "6ac656287b10819191fbba56b6eb4d82",
-        "Daily Finance Videos"
-      ],
-      [
-        "6abd22a8bfbc8191baf6641d6297c9f1",
-        "Finance Video Check Day 3",
-        "one-time date passed; no recorded run; left disabled"
-      ]
-    ],
-    "paused_possibly_unintentional": [
-      [
-        "Automation_1fbf2ba07cd08191affa2683bf3d3f39",
-        "BrandStudio Nashik Electronics Outreach",
-        "side-effecting email sender; leave paused and do not reactivate without explicit owner review"
-      ],
-      [
-        "6af8371eeafc8191a4edd05ee1feb8c8",
-        "Monitor Redington partner application replies"
-      ],
-      [
-        "6ad5b5b3b5248191a78080df8040d273",
-        "COUNTRY STOCK"
-      ],
-      [
-        "6ac26a37af5c819197ac532d15683436",
-        "Revenue Opportunity Radar"
-      ],
-      [
-        "6ac26abd86b481919c066cbcd34ca486",
-        "Revenue Autopilot",
-        "external commercial/account side effects possible"
-      ],
-      [
-        "6ac2698009ec81918d5a01a382c78378",
-        "Bug Bounty Radar"
-      ]
-    ],
-    "note": "Inventory returned 23 tasks with 3 enabled, 15 paused and 5 completed/one-time. Finance Video Check Day 3 is grouped with paused one-time tasks because its exact one-time schedule is past and no run is recorded. No task was modified."
-  },
   "repairs": [],
   "retries": [],
   "owner_actions": [
