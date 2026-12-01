@@ -107,11 +107,10 @@
       "rendered_candidates": 0,
       "final_videos_created": 0,
       "approved": 0,
+      "public_media_packages_archived": 0,
       "scheduled": 0,
       "published": 0,
       "blocked": 10,
-      "instagram_packages_created": 0,
-      "public_media_packages_archived": 0,
       "repository_commit": "890eb3e9581471ee7db5e874b64e3989af3d7d55"
     },
     {
@@ -140,8 +139,22 @@
       "scheduled": 0,
       "published": 0,
       "blocked": 10,
-      "buffer_posts_created": 0,
       "repository_commit": "15d8ff7fcd8be02e65e43c2ba9951631a8ae9bb7"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "blocked",
+      "report": "2026-12-01/publishing-status.json",
+      "requested_candidates": 10,
+      "rendered_candidates": 0,
+      "final_videos_created": 0,
+      "approved": 0,
+      "public_media_packages_archived": 0,
+      "scheduled": 0,
+      "published": 0,
+      "blocked": 10,
+      "buffer_posts_created": 0,
+      "repository_commit": "8b10d888668f8800003ff190692dd6cf8c7b2524"
     }
   ]
 }
