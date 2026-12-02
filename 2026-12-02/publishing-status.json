@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "timezone": "Asia/Kolkata",
+  "run_id": "2026-12-02-CENTRAL-BRAND-SUPERVISOR",
+  "overall_status": "blocked_preflight",
+  "preflight": {
+    "docs_read": [
+      "README.md",
+      "production/README.md (referenced by prior verified run ledger)",
+      "production-factory.yml",
+      "daily-editorial-gate-audit.yml",
+      "jobs/2026-11-30/central-brand-supervisor-run.json"
+    ],
+    "yt_read": [
+      "README.md",
+      "AUTOMATION_PIPELINE.md",
+      "content-index.json",
+      "2026-12-01/publishing-status.json"
+    ],
+    "production_supervisor": "not found in active DOCS main tree; no allowlisted supervisor health/repair command available",
+    "runner": "not verified online; factory targets self-hosted linux x64 docs-production; no live runner inventory or host probe",
+    "resources": "not checked on owner host; no FFmpeg/ffprobe, storage, GPU, local model, voice, or licence test claimed",
+    "latest_ci_observed": {
+      "docs_editorial_gate": {
+        "run_id": 46752757150,
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/artclass11/DOCS/actions/runs/46752757150"
+      },
+      "docs_package_quality": {
+        "run_id": 46469302495,
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/artclass11/DOCS/actions/runs/46469302495"
+      },
+      "yt_public_media_validation": {
+        "run_id": 46345720576,
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/artclass11/YT/actions/runs/46345720576"
+      }
+    },
+    "failure_class": [
+      "INFRA",
+      "CONFIG"
+    ],
+    "reason": "The active autonomous DOCS factory uses an English Kokoro voice and Postiz-oriented workflow; it does not establish the requested Marathi-first multi-brand Buffer pipeline. The required self-hosted runner and local resources are unverified. No rendering or repair attempted."
+  },
+  "buffer": {
+    "organization": "My organization",
+    "checked_at": "2026-12-02T08:26:03+05:30",
+    "channels": [
+      {
+        "name": "Aset",
+        "id": "6af01ffc62b70b94b0baef5e",
+        "service": "youtube",
+        "connected": true,
+        "locked": false
+      },
+      {
+        "name": "@arcstudio91",
+        "id": "6aea9a9ce29c69a17155bafe",
+        "service": "instagram",
+        "connected": true,
+        "locked": false
+      },
+      {
+        "name": "@brandsstudio11",
+        "expected_id": "6aea92efe29c69a17155710a",
+        "service": "instagram",
+        "connected": false,
+        "locked": null,
+        "observation": "Absent from live channel list"
+      }
+    ],
+    "aset_history": {
+      "period_checked": "2026-11-02 through 2026-12-02",
+      "returned_posts": 9,
+      "sent_after_notification_baseline": 6,
+      "scheduled_sending_error_matches": 0,
+      "pagination_complete": true,
+      "new_notifications": 0,
+      "reason": "All six sent IDs after the 2026-11-09 baseline match the six already recorded in the 2026-11-30 private notification ledger; no additional sent post was returned."
+    },
+    "create_attempted": false
+  },
+  "brands": [
+    {
+      "brand": "BRANDSTUDIO",
+      "youtube": {
+        "requested": "2 distinct Shorts + 2 long-form videos",
+        "created": 0,
+        "status": "BLOCKED_INFRA_CONFIG",
+        "provider_status": "not_submitted"
+      },
+      "instagram": {
+        "requested": "feed JPG + five-slide carousel + Reel",
+        "created": 0,
+        "status": "BLOCKED_ACCOUNT_INFRA",
+        "reason": "Exact business channel absent; no create_post attempted"
+      },
+      "seo_guides": "not changed; no current specification/price/link audit performed"
+    },
+    {
+      "brand": "AU INVEST",
+      "youtube": {
+        "requested": "DOCS-approved Marathi video/Short package",
+        "created": 0,
+        "status": "BLOCKED_INFRA_APPROVAL",
+        "approval": "full-watch/full-listen approval absent",
+        "provider_status": "not_submitted"
+      },
+      "instagram": "not configured; no destination inferred"
+    },
+    {
+      "brand": "ARCSTUDIO91",
+      "youtube": {
+        "requested": "DOCS-approved Marathi video/Short package",
+        "created": 0,
+        "status": "BLOCKED_INFRA_APPROVAL",
+        "approval": "independent YouTube full-watch/full-listen approval absent",
+        "provider_status": "not_submitted"
+      },
+      "instagram": {
+        "requested": "native 9:16 Reel only",
+        "created": 0,
+        "status": "BLOCKED_INFRA_APPROVAL",
+        "approval": "independent Instagram full-watch/full-listen approval absent",
+        "channel_connected": true,
+        "provider_status": "not_submitted"
+      },
+      "skipped_formats": [
+        "feed image",
+        "carousel",
+        "Stories"
+      ]
+    }
+  ],
+  "publication": {
+    "final_videos_created": 0,
+    "complete_media_packages_archived": 0,
+    "status_report_archived": 1,
+    "buffer_posts_created": 0,
+    "scheduled": 0,
+    "sent": 0,
+    "buffer_post_ids": []
+  },
+  "repairs": {
+    "attempted": 0,
+    "verified": 0,
+    "not_repaired": "Runner unavailable/unverified; no supervisor script or allowlisted repair found",
+    "retries": 0
+  },
+  "automation_estate": {
+    "total": 23,
+    "enabled": 3,
+    "paused": 15,
+    "completed_one_time": [
+      {
+        "title": "Finance Video Check Day 1",
+        "id": "6abd22a65e8c8191ae9db4eb2d924079"
+      },
+      {
+        "title": "Finance Video Check Day 2",
+        "id": "6abd22a40e5c8191bffd8d321f7c0ac8"
+      },
+      {
+        "title": "Jeweller Email 1",
+        "id": "6ab51608c2088191a1a346e1400c2471"
+      },
+      {
+        "title": "Jeweller Email 2",
+        "id": "6ab516069294819192f20262f951a120"
+      },
+      {
+        "title": "Jeweller Email 3",
+        "id": "6ab516045f588191852377d7432f492d"
+      }
+    ],
+    "pagination_complete": true,
+    "enabled_tasks": [
+      {
+        "title": "NUMBERS Daily Audit",
+        "id": "6b0c31afcb7881919a9b80c6999aece0",
+        "state": "ENABLED + NEEDS_CHECK",
+        "last_run": "2026-12-01T07:47:05.980582+00:00"
+      },
+      {
+        "title": "DOCS Global Stock Markets Agent",
+        "id": "6af5e8c4465c81919de4d2dac26e96bc",
+        "state": "ENABLED + NEEDS_CHECK",
+        "last_run": "2026-12-01T12:36:34.057154+00:00"
+      },
+      {
+        "title": "Self-healing brand publisher",
+        "id": "6ae31d4d9e48819183df3fbf8097a017",
+        "state": "ENABLED + NEEDS_CHECK",
+        "last_run": "2026-12-02T02:55:40.970279Z",
+        "latest_attempt": "in_progress",
+        "prior_completed_result": "2026-12-01 production blocked"
+      }
+    ],
+    "paused_intentional": [
+      {
+        "title": "ASET Daily Auto Publisher",
+        "id": "6b0323a90d588191837de5a82c1c215c"
+      },
+      {
+        "title": "ARCSTUDIO91 Daily Carousel",
+        "id": "6ad981fc130881919ed1c386806258ce"
+      },
+      {
+        "title": "Aset YouTube publication notification",
+        "id": "6af1d8d1a6f08191a142eaa736100aeb"
+      },
+      {
+        "title": "ARCSTUDIO91 Marathi Daily Content",
+        "id": "6adfe133f2e08191bbe28deaa18e2b15"
+      },
+      {
+        "title": "Aset YouTube daily publisher",
+        "id": "6ad31f1eb2908191bf5ec067ed031574"
+      },
+      {
+        "title": "BRANDSTUDIO Phone SEO Auto-Post",
+        "id": "6ae2cb7f3b9c81919c7d043d493ca748"
+      },
+      {
+        "title": "Finance Video Daily Supervisor",
+        "id": "6abd22b7f04481919e8605502212a3b9"
+      },
+      {
+        "title": "Daily Finance Videos",
+        "id": "6ac656287b10819191fbba56b6eb4d82"
+      }
+    ],
+    "paused_owner_review": [
+      {
+        "title": "BrandStudio Nashik Electronics Outreach",
+        "id": "Automation_1fbf2ba07cd08191affa2683bf3d3f39",
+        "risk": "external email side effects"
+      },
+      {
+        "title": "Monitor Redington partner application replies",
+        "id": "6af8371eeafc8191a4edd05ee1feb8c8",
+        "risk": "owner confirms ongoing usefulness"
+      },
+      {
+        "title": "COUNTRY STOCK",
+        "id": "6ad5b5b3b5248191a78080df8040d273",
+        "risk": "scope confirmation"
+      },
+      {
+        "title": "Revenue Opportunity Radar",
+        "id": "6ac26a37af5c819197ac532d15683436",
+        "risk": "owner reactivation decision"
+      },
+      {
+        "title": "Revenue Autopilot",
+        "id": "6ac26abd86b481919c066cbcd34ca486",
+        "risk": "possible commercial/account side effects"
+      },
+      {
+        "title": "Bug Bounty Radar",
+        "id": "6ac2698009ec81918d5a01a382c78378",
+        "risk": "authorization and usefulness"
+      },
+      {
+        "title": "Finance Video Check Day 3",
+        "id": "6abd22a8bfbc8191baf6641d6297c9f1",
+        "risk": "one-time date passed; no recorded run"
+      }
+    ],
+    "changes_made": 0,
+    "supervisor_preserved": true
+  },
+  "owner_actions": [
+    "Bring the configured docs-production Linux self-hosted runner online and verify storage, FFmpeg/ffprobe, local search/LLM services, Marathi voice/model cache and exact licence evidence.",
+    "Reconnect the exact @brandsstudio11 Instagram account in Buffer.",
+    "Resolve the private DOCS Marathi-first three-brand Buffer implementation gap; do not route through the English/Postiz factory.",
+    "After real final media exists, complete separate full-watch/full-listen approvals for AU INVEST YouTube, ARCSTUDIO91 YouTube and ARCSTUDIO91 Instagram."
+  ]
+}
