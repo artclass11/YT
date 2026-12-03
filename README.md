@@ -1,3 +1,25 @@
+# Aset YouTube — Publication Archive
+
+Public-safe index of Aset YouTube publishing activity and approved release packages.
+
+<p align="center">
+<a href="https://github.com/artclass11/YT/archive/refs/heads/main.zip"><img alt="Download Source ZIP" src="https://img.shields.io/badge/Download-Source%20ZIP-1F6FEB?style=for-the-badge"></a>
+<a href="https://github.com/artclass11/YT/blob/main/content-index.json"><img alt="Open Content Index" src="https://img.shields.io/badge/Open-Content%20Index-4B5563?style=for-the-badge"></a>
+<a href="https://github.com/artclass11/YT/tree/main"><img alt="Browse Video Archive" src="https://img.shields.io/badge/Browse-Video%20Archive-0F766E?style=for-the-badge"></a>
+<a href="https://www.instagram.com/amormagics/"><img alt="Contact Instagram" src="https://img.shields.io/badge/Contact-Instagram-C13584?style=for-the-badge"></a>
+</p>
+
+**Status:** Public archive. Publication status is evidence-based; a queued slot is not proof of publication.
+
+The source ZIP contains project files, not a prebuilt installer. A public API or hosted MCP endpoint is not claimed unless one is explicitly listed above.
+
+**Interested in acquiring, licensing or partnering on this project?** [Contact @amormagics on Instagram](https://www.instagram.com/amormagics/).
+
+## Project documentation
+
+<details>
+<summary>Open full setup instructions, technical documentation and project details</summary>
+
 # Aset YouTube — Public Publication Archive
 
 This repository is the public-safe index of Aset YouTube publishing activity.
@@ -20,3 +42,6 @@ The complete public media and Buffer publishing contract is in [AUTOMATION_PIPEL
 - [Validator](scripts/validate_public_media.py) checks exact hashes, file integrity, MP4 streams, full decode and anonymous direct-download access.
 - Only the authorized Aset publishing automation may submit approved assets to Buffer. The public repo is not permission to publish create-only brand lanes.
 - Unapproved drafts, secrets, credentials and private reviewer evidence do not belong in this public repository.
+
+
+</details>
